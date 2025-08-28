@@ -1,0 +1,23 @@
+﻿# Python
+__pycache__/
+*.pyc
+mental-health-backend/venv/
+
+# Node
+mental-health-frontend/node_modules/
+mental-health-frontend/dist/
+mental-health-frontend/build/
+
+# Env files
+.env
+*.env
+mental-health-backend/.env
+mental-health-frontend/.env
+
+# Local DBs / logs
+*.db
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
